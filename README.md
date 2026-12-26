@@ -1,5 +1,7 @@
 # ☕ BrewBean Coffee Co. — Executive Sales & Profitability Analytics
 
+![Dashboard Demo](dashboard_demo.mp4)
+
 ## 📌 Project Overview
 An end-to-end interactive *Power BI* business intelligence solution built for *BrewBean Coffee Co.* to track regional revenue performance, store-level target attainment, product profitability, and discount sensitivity across North and South operations.
 
@@ -24,19 +26,19 @@ An end-to-end interactive *Power BI* business intelligence solution built for *B
 ## 🖼️ Dashboard Pages
 
 ### 1. Executive Overview
-![Executive Overview](Images/01_Executive_Overview.png)
+![Executive Overview](01_Executive_Overview.png)
 
 ### 2. Growth & Targets
-![Growth & Targets](Images/02_Growth_&_Targets.png)
+![Growth & Targets](02_Growth_&_Targets.png)
 
 ### 3. Product & Geographic Insights
-![Product & Geographic Insights](Images/03_Product_Geo_Insights.png)
+![Product & Geographic Insights](03_Product_Geo_Insights.png)
 
 ### 4. Discount Simulator
-![Discount Simulator](Images/04_Discount_Simulator.png)
+![Discount Simulator](04_Discount_Simulator.png)
 
 ---
 
 ## 🚀 How to Use This Project
 1. View the full static report anytime in [BrewBean_Dashboard_Report.pdf](BrewBean_Dashboard_Report.pdf).
-2. Or download BrewBean_Report&Dashboard.pbix and open it in *Power BI Desktop* to interact with the slicers and What-If simulator live.
+2. Or download [BrewBean_Report&Dashboard.pbix](BrewBean_Report&Dashboard.pbix) and open it in *Power BI Desktop* to interact with the slicers and What-If simulator live.
