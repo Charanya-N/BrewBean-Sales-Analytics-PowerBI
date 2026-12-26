@@ -1,6 +1,7 @@
 # ☕ BrewBean Coffee Co. — Executive Sales & Profitability Analytics
 
-![Dashboard Demo](dashboard_demo.mp4)
+🎥 **[Watch the 15-Second Interactive Dashboard Demo](https://githubusercontent.com)**
+
 
 ## 📌 Project Overview
 An end-to-end interactive *Power BI* business intelligence solution built for *BrewBean Coffee Co.* to track regional revenue performance, store-level target attainment, product profitability, and discount sensitivity across North and South operations.
