@@ -1,0 +1,31 @@
+{
+  "name": "BrewBean Executive Espresso",
+  "dataColors": [
+    "#2C1E16",
+    "#C67C4E",
+    "#64748B",
+    "#94A3B8",
+    "#475569",
+    "#D97706",
+    "#1E293B",
+    "#A8A29E"
+  ],
+  "background": "#F8FAFC",
+  "foreground": "#1E293B",
+  "tableAccent": "#2C1E16",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E2E8F0" } }, "radius": 10 }],
+        "dropShadow": [{ "show": true, "color": { "solid": { "color": "#CBD5E1" } }, "position": "Outer", "preset": "BottomRight" }],
+        "title": [{ "fontFamily": "Segoe UI", "fontSize": 13, "bold": true, "fontColor": { "solid": { "color": "#1E293B" } } }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#F8FAFC" } }, "transparency": 0 }]
+      }
+    }
+  }
+}
